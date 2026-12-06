@@ -77,7 +77,7 @@ A phased backend foundation for a multi-chain crypto opportunity platform. The c
 
 ## Professional Background
 
-I hold a **B.Com** and an **MBA in Finance and Information Technology**, with **4–5 years of experience in accounting**. That background informs my interest in systems that improve operational processes, data handling, and business decision-making.
+I hold a **B.A. in 3D Animation & Visual Effects** and **Masters in Network Administration** with **4–5 years of experience in Various Sectors**. That background informs my interest in systems that improve operational processes, data handling, and business decision-making.
 
 I am focused on opportunities in **Applied AI Engineering, AI Automation, Backend Automation, and Workflow Engineering**.
 
